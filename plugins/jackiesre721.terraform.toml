@@ -1,0 +1,7 @@
+repository = "https://github.com/jackiesre721/openidea-terraform"
+suggest = ["main.tf", "versions.tf", "providers.tf", "variables.tf", "outputs.tf"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/jackiesre721/openidea-terraform/releases/download/v0.1.0/jackiesre721.terraform-0.1.0.oiplugin"
+sha256 = "741eed78a11582efae4a80394641c9287e5cc50d00c8e6ae6dcfb4c1a1976af9"
