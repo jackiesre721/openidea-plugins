@@ -5,3 +5,8 @@ suggest = ["main.tf", "versions.tf", "providers.tf", "variables.tf", "outputs.tf
 version = "0.1.0"
 package = "https://github.com/jackiesre721/openidea-terraform/releases/download/v0.1.0/jackiesre721.terraform-0.1.0.oiplugin"
 sha256 = "741eed78a11582efae4a80394641c9287e5cc50d00c8e6ae6dcfb4c1a1976af9"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/jackiesre721/openidea-terraform/releases/download/v0.1.1/jackiesre721.terraform-0.1.1.oiplugin"
+sha256 = "1b2c3ba138a3b5e76941c262c7a9a2a3add5b35e4c5fd4c0dc8d66372293d473"
